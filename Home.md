@@ -38,7 +38,7 @@ To run a certain test make sure you're already in the puppeteer folder and then 
 
 So far we have 7 test with puppeteer:
 
-- lscreenshot.js: Takes a scrrenshot of the login page.
+- screenshot.js: Takes a scrrenshot of the login page.
 
 ```javascript
 // Importing the puppeteer library and setting a URL for the page to be loaded
